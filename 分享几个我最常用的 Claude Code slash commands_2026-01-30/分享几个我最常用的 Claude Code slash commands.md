@@ -43,7 +43,7 @@ commit message 格式要统一 ，PR 要写测试用例，Release Notes 要分�
   
 用了挺久，特别顺手。
 
-![](assets/577b269253050e9a17a8292e686c0ad9.jpg)
+![](assets/577b269253050e9a17a8292e686c0ad9.webp)
 
   
 
