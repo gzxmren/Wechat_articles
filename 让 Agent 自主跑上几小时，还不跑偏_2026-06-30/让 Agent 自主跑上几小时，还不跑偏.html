@@ -29,7 +29,7 @@
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">听完我想从自己的角度讲四件事：为什么 agent 跑不久就会跑偏、Anthropic 怎么看"练模型还是搭脚手架"这条岔路、当下最有效的 harness 长什么样、以及——最容易被忽略的——怎么把它真正调好。</p>
 <h2 style="font-size:22px;font-weight:700;margin:2em 0 0.8em;color:#000;line-height:1.45;">一、为什么 agent 跑着跑着就跑偏了</h2>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">Andrew 把这件事拆成三个难题，有的直观，有的相当反直觉。</p>
-<p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><img alt="" data-ratio="0.3925925925925926" data-w="1080" src="assets/de68fc53f83f9f4bf2ce2596faaa1407.png" style="max-width: 100%;display: block;margin: 1.5em auto;height: auto !important;"/></p>
+<p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><img alt="" data-ratio="0.3925925925925926" data-w="1080" src="assets/de68fc53f83f9f4bf2ce2596faaa1407.webp" style="max-width: 100%;display: block;margin: 1.5em auto;height: auto !important;"/></p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">第一个是 <strong style="color:#000;font-weight:700;">context</strong>。context window 是有限的，开一个新 session 就像得了健忘症，agent 得从头来过，所以你需要某种 memory。更麻烦的是 context rot——session 越深入，连贯性越差；还有一种叫 context anxiety 的现象，模型快用到窗口末尾时会变得"焦虑"，急匆匆把手头的事草草收尾。</p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">这像一个人加班到后半夜：越往后脑子越糊，眼看着要到点了，手里的活就开始凑合交差。</p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">第二个是 <strong style="color:#000;font-weight:700;">planning</strong>。模型开箱即用并不擅长规划，要么想一把梭把所有事一次做完，要么搭了半个功能就停下，要么干脆把 context 耗光，留下一个半成品。</p>
@@ -59,7 +59,7 @@
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">另一条路是改 <strong style="color:#000;font-weight:700;">harness</strong>——模型外面那一圈脚手架。agent SDK 里那些 primitive 都属于这一层：核心的 agent loop、subagent、从 CLAUDE.md 和 skills 里带进来的上下文、权限系统。你用这套框架，给自己要做的事搭一个专用的 harness。</p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">真正的洞察在这里：<strong style="color:#000;font-weight:700;">harness 不会随着模型变强而消失，而是和模型一起协同进化</strong>。</p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">Anthropic 过去一年每发一个模型，几乎都同时发布一批 harness 变更。流程通常是：先发现模型的某个短板，用 harness 把它补上；然后训练模型学会用这块 harness；等模型自己内化了这个能力，再把那块脚手架整个删掉。Andrew 一年的发布时间线——从 Sonnet 3.7、Claude Code research preview，到 Ralph loop、checkpoints、skills、server-side compaction、1M context——就是这个循环一遍遍跑出来的。</p>
-<p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><img alt="" data-ratio="0.2" data-w="1080" src="assets/f82e696aca9fefdd107979b351af3c39.png" style="max-width: 100%;display: block;margin: 1.5em auto;height: auto !important;"/></p>
+<p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><img alt="" data-ratio="0.2" data-w="1080" src="assets/f82e696aca9fefdd107979b351af3c39.webp" style="max-width: 100%;display: block;margin: 1.5em auto;height: auto !important;"/></p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">这一条特别值得管理者记住。很多人现在会问：模型都这么强了，还需要 prompt engineering、还需要那些工程脚手架吗？一线给出的答案是：需要，但脚手架在不断往上移。今天你手搭的东西，明天可能就被模型吃进去了；可搭脚手架这件事本身不会停。</p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">这条线我之前写《会写 prompt，已经不够了》时也聊过——工程的重心，正从写 prompt 往搭 loop、调 harness 上移。</p>
 <h2 style="font-size:22px;font-weight:700;margin:2em 0 0.8em;color:#000;line-height:1.45;">三、当下最有效的 harness：让两个 agent 互相较劲</h2>
@@ -73,9 +73,9 @@
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">Ash 给了个特别贴切的类比：让我去评一幅画、点评一道菜，很容易；让我亲手画出来、做出来，难得多。这套 harness 做的，就是在利用"LLM 当 critic 的能力"远强于"它当 builder 时自我批判的能力"这个落差。</p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">具体结构借了 GAN 的思路：一个 generator 负责建造，一个 evaluator 负责评判，两者拆成<strong style="color:#000;font-weight:700;">各自独立的 context window、各自独立的 system prompt</strong>，中间用对抗压力顶着。关键是，这个 evaluator 不是读读 diff 就完事——它用 Playwright 真的把页面打开，点来点去，亲自试玩，再把意见甩回给 generator。</p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">光有两个角色还不够，再加一个 <strong style="color:#000;font-weight:700;">planner</strong>，整套就成了一个 PM、IC、QA 的组织结构。planner 只把一句话拆成高层的 sprint，<strong style="color:#000;font-weight:700;">故意不去规划琐碎的技术细节</strong>——因为细节一旦定错，会跨越每一个 sprint 级联放大。然后 generator 和 evaluator 先就"做到什么算完成"谈出一份 contract（有个 app 谈出了 27 条验收标准），双方都同意了才动手建。</p>
-<p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><img alt="" data-ratio="0.5074074074074074" data-w="1080" src="assets/dfabc4e4e217d06f4fdfd923af470d61.png" style="max-width: 100%;display: block;margin: 1.5em auto;height: auto !important;"/></p>
+<p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><img alt="" data-ratio="0.5074074074074074" data-w="1080" src="assets/dfabc4e4e217d06f4fdfd923af470d61.webp" style="max-width: 100%;display: block;margin: 1.5em auto;height: auto !important;"/></p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">最有说服力的是一个叫 RetroForge 的例子。同样一句 prompt——"build a retro game maker"，同样的模型，跑两遍。</p>
-<p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><img alt="" data-ratio="0.39351851851851855" data-w="1080" src="assets/29f0b538ecb9d186b67e92273a98cf6c.png" style="max-width: 100%;display: block;margin: 1.5em auto;height: auto !important;"/></p>
+<p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><img alt="" data-ratio="0.39351851851851855" data-w="1080" src="assets/29f0b538ecb9d186b67e92273a98cf6c.webp" style="max-width: 100%;display: block;margin: 1.5em auto;height: auto !important;"/></p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">第一遍是 solo loop，agent 自己循环。结果表面上有模有样：画布、调色板、预览都在；但进了游戏模式，按方向键、按空格，什么都没发生。agent 根本不知道怎么测自己，也不知道"玩一个游戏并通关"到底意味着什么。</p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">第二遍上了完整 harness，大约花了 6 小时、200 美元。它给自己起名 RetroForge，做了 54 色调色板，连 prompt 里压根没提的"AI 关卡助手"都做了出来，物理引擎真的能跑，方向键能动，角色会和城墙碰撞。Ash 的总结很干脆：</p>
 <blockquote style="margin:1.6em 0;padding:0.8em 1.2em 0.8em 1.4em;border-left:3px solid #1f1f1f;background:#f7f7f7;color:#4a4a4a;font-size:15px;line-height:1.8;">
