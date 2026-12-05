@@ -43,7 +43,7 @@ AI 现在可以：
 
 Scrapling。
 
-![](assets/3c8312a22176a18e1c207dd0a2fca11e.png)
+![](assets/3c8312a22176a18e1c207dd0a2fca11e.webp)
 
   
 
@@ -69,7 +69,7 @@ beautifulsoup
 
 Scrapling 直接做成了一套统一能力。
 
-![](assets/296d370b12dae6a763cd779406ffbd33.png)
+![](assets/296d370b12dae6a763cd779406ffbd33.webp)
 
   
 
