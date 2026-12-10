@@ -36,7 +36,7 @@
 <p style="margin:0.5em 0;color:#4a4a4a;line-height:1.8;font-size:15px;margin-bottom:0;">区别不在模型，而在围绕模型的那个循环。</p>
 </blockquote>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">下面先给一张 9 步全貌，再按"动手前 / 动手中 / 收尾"三段拆开讲。</p>
-<p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><img alt="" data-ratio="0.36203703703703705" data-w="1080" src="assets/49c85c21f93ac43f8d2e4f3a7822c0f3.webp" style="max-width: 100%;display: block;margin: 1.5em auto;height: auto !important;"/></p>
+<p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><img alt="" data-ratio="0.36203703703703705" data-w="1080" src="assets/49c85c21f93ac43f8d2e4f3a7822c0f3.png" style="max-width: 100%;display: block;margin: 1.5em auto;height: auto !important;"/></p>
 <table style="border-collapse:collapse;margin:1.6em 0;width:100%;font-size:14px;line-height:1.6;" width="100%">
 <thead>
 <tr>
@@ -108,13 +108,13 @@
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><strong style="color:#000;font-weight:700;">第 4 步 · 拆成小的、可评审的片段来建。</strong> 计划批准、规范加载之后，build 这一步几乎是无聊的——而这正是重点。让 agent 把方案实现成一个个小的、自包含的片段，而不是一坨巨型 diff。道理你做过 code review 就懂：给你一个两千行的 PR，和给你五个两百行的 PR，哪个你敢说"我真看过了"。小改动易验证，出事也易回滚。</p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><strong style="color:#000;font-weight:700;">第 5 步 · 用 hooks 焊死不可商量的底线。</strong> 这一步把"真正的资深配置"和"打磨得很漂亮的实习生配置"区分开。hooks 是在 Claude Code 生命周期特定节点触发的 shell 命令，和 CLAUDE.md 不同，它<strong style="color:#000;font-weight:700;">每一次都确定性执行</strong>。"编辑后必跑 linter""绝不让带着失败测试的 commit 通过"——这些就从建议变成了保证。</p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">回到第 3 步那个伏笔。CLAUDE.md 和 hooks 的关系，像员工手册和门禁刷卡：手册里写"离开锁门"，大家大概会照做，但你不会把真正不能让人进的机房交给一句手册——那得靠门禁，不靠自觉。<strong style="color:#000;font-weight:700;">CLAUDE.md 设默认值，hooks 强制底线。</strong></p>
-<p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><img alt="" data-ratio="0.5583333333333333" data-w="1080" src="assets/c6b52fb5f1c2af260bb21569eca8edee.webp" style="max-width: 100%;display: block;margin: 1.5em auto;height: auto !important;"/></p>
+<p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><img alt="" data-ratio="0.5583333333333333" data-w="1080" src="assets/c6b52fb5f1c2af260bb21569eca8edee.png" style="max-width: 100%;display: block;margin: 1.5em auto;height: auto !important;"/></p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">这一条之前我在公众号专门写过一篇——《Claude Code 使用系列 01｜我用 hook 给 Claude 上了 4 道红绿灯》，里面就一句话能概括：CLAUDE.md 是建议，hook 是强制，这是 AI 工程化里很关键的一跳。很多团队把红线写进 CLAUDE.md 就以为安全了，其实只有 hook 卡得住。</p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><strong style="color:#000;font-weight:700;">第 6 步 · 让它证明改动真的有效。</strong> 资深工程师不信任没测过的代码，包括自己写的。让 agent 给每个改动写测试并运行，再配上第 5 步那个 hook，测试套件自动跑——于是"它能用"意味着测试真的通过了，而不是 diff 看起来像那么回事。"看着挺好"四个字，在这套流程里没有位置。</p>
 <h2 style="font-size:22px;font-weight:700;margin:2em 0 0.8em;color:#000;line-height:1.45;">三、收尾闭环：换一双眼睛挑刺，循环到干净，一键发车</h2>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><strong style="color:#000;font-weight:700;">第 7 步 · 让第二个 agent 评审第一个。</strong> code review 之所以有效，是因为评审的人没写这段代码。这一点可以复刻：起一个带干净 context window 的 review subagent，它唯一的工作就是批判这个改动。因为它有自己的上下文、又被赋予了批评者的角色，它能抓出建造者一路自我合理化、糊弄过去的东西。找个全程没参与项目的同事来挑刺，效果就来自他那份"我没有要维护自己面子"的干净。</p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><strong style="color:#000;font-weight:700;">第 8 步 · 修掉评审发现的问题，然后重新检查。</strong> 这一步才是让它成为 loop、而不是一条直线的地方。评审暴露问题，agent 修，然后检查和评审在修复后的版本上<strong style="color:#000;font-weight:700;">再跑一遍</strong>。不回到干净状态就不往前走。改 bug 从来不是改完就完——是改完、重测、重审，直到这一轮真的干净。</p>
-<p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><img alt="" data-ratio="0.2" data-w="1080" src="assets/efcfbd11850adc73a010df88dfe0254a.webp" style="max-width: 100%;display: block;margin: 1.5em auto;height: auto !important;"/></p>
+<p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><img alt="" data-ratio="0.2" data-w="1080" src="assets/efcfbd11850adc73a010df88dfe0254a.png" style="max-width: 100%;display: block;margin: 1.5em auto;height: auto !important;"/></p>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;"><strong style="color:#000;font-weight:700;">第 9 步 · 用一个 slash command 发车。</strong> 改动干净了就发布：一个清晰的 commit，一个带真实描述的 PR。资深的点睛之笔，是把这整个 9 步 loop 包成一个自定义 slash command，从此再也不用手工重新拼装。保存一次，一条命令触发整条流水线。作者给它起的名字是 <code style='font-family:"JetBrains Mono", Menlo, Monaco, Consolas, "Courier New", monospace;font-size:14px;background:#f4f4f4;color:#1f1f1f;padding:0.1em 0.4em;border-radius:2px;'>/ship</code>。</p>
 <h2 style="font-size:22px;font-weight:700;margin:2em 0 0.8em;color:#000;line-height:1.45;">几条最值得记住的</h2>
 <p style="margin:1.5em 0;color:#1f1f1f;line-height:1.85;">读完整篇，真正值得记住的不是这 9 步本身——而是它背后的几个判断。</p>

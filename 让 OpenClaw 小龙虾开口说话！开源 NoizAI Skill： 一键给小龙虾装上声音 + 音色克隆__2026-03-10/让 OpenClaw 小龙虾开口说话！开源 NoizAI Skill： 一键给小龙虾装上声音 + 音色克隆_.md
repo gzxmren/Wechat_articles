@@ -11,7 +11,7 @@
 
 它让AI 助手（如 OpenClaw 小龙虾）能够开口说话，甚至克隆任何人的音色，从而为AI交互带来前所未有的陪伴感和人格化体验。
 
-![](assets/e16958247ba5f2eecf5d58990d734647.webp)
+![](assets/e16958247ba5f2eecf5d58990d734647.png)
 
 该项目旨在将高级音视频处理能力转化为开发者可调用的原子化技能，使 AI 机器人不再仅仅是文字聊天框，而是能用人声交流的情感助手。
 
@@ -29,13 +29,13 @@ NoizAI/skills 提供了5个核心技能，几乎涵盖了 AI Agent 与语音结�
 
 支持 Kokoro（本地）和 Noiz（云端）两种后端。提供简单模式、时间轴精确渲染、精确时长控制，并支持通过参考音频进行音色克隆。
 
-![](assets/86c52d67b4f9146f1afd3fd6ae2f1df4.webp)
+![](assets/86c52d67b4f9146f1afd3fd6ae2f1df4.png)
 
 **用目标人物的声音进行对话**
 
 可自动在线寻找目标人物（真实或虚构角色）的语音，提取干净参考样本，并用其音色生成语音回复，实现与任何人对话的体验。
 
-![](assets/5b52b7503ce77a84f86f63519f179601.webp)![](assets/7842bf0949af6d05bb625ea45c5f3391.webp)
+![](assets/5b52b7503ce77a84f86f63519f179601.png)![](assets/7842bf0949af6d05bb625ea45c5f3391.png)
 
 **特色语音（Characteristic Voice）**
 
@@ -45,7 +45,7 @@ NoizAI/skills 提供了5个核心技能，几乎涵盖了 AI Agent 与语音结�
 
 将视频中的语音翻译成另一种语言，用 TTS 生成配音并替换原始音轨，同时保留视频画面，实现跨语言视频内容的快速本地化。
 
-![](assets/7842bf0949af6d05bb625ea45c5f3391.webp)
+![](assets/7842bf0949af6d05bb625ea45c5f3391.png)
 
 **技能管理与扩展**
 
@@ -81,7 +81,7 @@ NoizAI/skills 提供了5个核心技能，几乎涵盖了 AI Agent 与语音结�
 
 在 Agent Teams 中，为不同角色（运营、客服、代码助手）配置不同音色，用户无需看屏幕，仅凭声音即可辨识当前对话的 AI，提升多任务处理效率。
 
-![](assets/dcd82f912980f66e16ec3cd9fbbfe61d.webp)
+![](assets/dcd82f912980f66e16ec3cd9fbbfe61d.png)
 
 **无障碍交互场景**
 
@@ -91,7 +91,7 @@ NoizAI/skills 提供了5个核心技能，几乎涵盖了 AI Agent 与语音结�
 
 为 OpenClaw 等 AI 助手赋予独特音色，使其在心理层面更真实，极大增强互动趣味性。
 
-![](assets/42f06fbbc6a7914e59c6091a5d6f1e2c.webp)
+![](assets/42f06fbbc6a7914e59c6091a5d6f1e2c.png)
 
 **内容创作与本地化**
 
@@ -118,7 +118,7 @@ NoizAI的skills 通过开源、模块化方式，将专业的语音 AI 能力走
 **  
 **
 
-![图片](assets/9368ea7833d07221af93949c694deb63.webp)
+![图片](assets/9368ea7833d07221af93949c694deb63.jpg)
 
 **小编免费共享AI开源项目知识库，**
 
@@ -129,7 +129,7 @@ NoizAI的skills 通过开源、模块化方式，将专业的语音 AI 能力走
 ****  
 ****
 
-![图片](assets/7f64689293d64ab8b40d2c3547009f5d.mp4)
+![图片](assets/7f64689293d64ab8b40d2c3547009f5d.gif)
 
 AI开源项目知识库：https://qyxznlkmwx.feishu.cn/wiki/BwWIwsCOuiMWGmkUzNHcKLvPnPh
 

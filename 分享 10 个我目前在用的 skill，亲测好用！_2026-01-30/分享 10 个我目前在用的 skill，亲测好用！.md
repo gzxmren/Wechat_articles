@@ -5,17 +5,17 @@
 
 ---
 
-![](assets/4f7b1be393485afee73ad2ffe41c4b8f.webp)
+![](assets/4f7b1be393485afee73ad2ffe41c4b8f.jpg)
 
   
 
 
-![](assets/9b2c08dbb5135cad2c200e983870e0e8.webp)
+![](assets/9b2c08dbb5135cad2c200e983870e0e8.jpg)
 
   
 
 
-![](assets/76f25890ddf054f6fb176c4b13b3bd5e.webp)
+![](assets/76f25890ddf054f6fb176c4b13b3bd5e.jpg)
 
   
 

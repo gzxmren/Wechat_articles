@@ -22,7 +22,7 @@
     <body>
         <div class="rich_media_title">给 OpenClaw Agent Team 装上记忆——踩了19天坑，终于搞明白了</div>
         <div class="content">
-            <div class="rich_media_content js_underline_content defaultNoSetting" id="js_content" style="visibility: visible; opacity: 1; "><section data-provider="WenYan" style='font-family: system-ui, "Apple Color Emoji", "Segoe UI", "Segoe UI Symbol", "Noto Sans", "Roboto", sans-serif;line-height: 1.75;font-size: 16px;'><img data-ratio="0.5583333333333333" data-type="png" data-w="1080" src="assets/f278c275ba14955c447841eea08bd095.webp" style="width: 100%;display: block;height: auto !important;"/>
+            <div class="rich_media_content js_underline_content defaultNoSetting" id="js_content" style="visibility: visible; opacity: 1; "><section data-provider="WenYan" style='font-family: system-ui, "Apple Color Emoji", "Segoe UI", "Segoe UI Symbol", "Noto Sans", "Roboto", sans-serif;line-height: 1.75;font-size: 16px;'><img data-ratio="0.5583333333333333" data-type="png" data-w="1080" src="assets/f278c275ba14955c447841eea08bd095.png" style="width: 100%;display: block;height: auto !important;"/>
 <blockquote style="display: block;font-size: 0.9em;border-left: 3px solid rgb(72, 112, 172);padding: 0.5em 1em;margin: 0px;background: rgb(246, 248, 250);color: rgb(64, 70, 79);">
 <p style="margin: 1em 0px;"><strong style="color: rgb(72, 112, 172);">Wesley AI 日记 · 第2集</strong>｜一人公司 × AI Agent 实战复盘</p>
 <p style="margin: 1em 0px;">用 OpenClaw 搭建 AI Agent 团队的第19天，我终于搞清楚：给 AI 装记忆，不是写几个文件这么简单。这是一个需要系统设计的工程问题。</p>
@@ -45,7 +45,7 @@
 <p style="margin: 1em 0px;">第三天，还是 <code style='font-family: Menlo, Monaco, Consolas, "Liberation Mono", "Roboto Mono", "Courier New", "Microsoft YaHei", monospace;color: rgb(72, 112, 172);font-size: 0.9em;font-weight: normal;word-wrap: break-word;padding: 2px 4px;border-radius: 3px;margin: 2px;background-color: rgb(246, 248, 250);word-break: break-all;'>&lt;img&gt;</code> 标签。</p>
 <p style="margin: 1em 0px;">我终于反应过来：这不是 AI Agent 在摆烂，是它<strong style="color: rgb(72, 112, 172);">真的不记得</strong>。每次对话窗口一关，之前所有的信息都消失了。我批评过它三次，但对它来说，每次都是第一次犯这个错误。</p>
 <p style="margin: 1em 0px;"><strong style="color: rgb(72, 112, 172);">这就是 AI Agent 的金鱼记忆——不是记性差，是每天都是第一天上班的员工。</strong></p>
-<p style="margin: 1em 0px;"><img alt="金鱼记忆——AI裸奔阶段" data-ratio="0.5092592592592593" data-type="jpeg" data-w="1080" src="assets/405c0cb98d3fe1b8b82831dd9508f921.webp" style="max-width: 100%;margin: 0px auto;display: block;height: auto !important;" title="金鱼记忆——AI裸奔阶段"/></p>
+<p style="margin: 1em 0px;"><img alt="金鱼记忆——AI裸奔阶段" data-ratio="0.5092592592592593" data-type="jpeg" data-w="1080" src="assets/405c0cb98d3fe1b8b82831dd9508f921.jpg" style="max-width: 100%;margin: 0px auto;display: block;height: auto !important;" title="金鱼记忆——AI裸奔阶段"/></p>
 <p style="margin: 1em 0px;">金鱼的记忆据说只有 7 秒。AI Agent 的记忆，是一个 context window。Context 一清，全清零。在 OpenClaw 中，每个 Agent session 独立运行，不跨 session 共享状态——这是设计如此，不是 Bug。</p>
 <hr style="margin-top: 20px;margin-bottom: 20px;border-width: 2px 0px 0px;border-style: solid none none;border-color: rgb(238, 242, 245) currentcolor currentcolor;border-image: none;border-radius: 2px;"/>
 <h3 style="padding: 0px;color: rgb(72, 112, 172);margin: 1.2em 0px 1em;font-size: 1.3em;"><span>阶段2：随手笔记（3/3-3/6）—— 有记忆，但碎片化</span></h3>
@@ -77,7 +77,7 @@
 <p style="margin: 1em 0px;">新增了四个机制：</p>
 <ul style="list-style-type: disc;"><li><section><strong style="color: rgb(72, 112, 172);">active-tasks.md</strong>——实时任务看板，CEO AI Agent 每 15 分钟检查一次</section></li><li><section><strong style="color: rgb(72, 112, 172);">.publish-locks/</strong>——发布互斥锁，有锁不发，发后生锁</section></li><li><section><strong style="color: rgb(72, 112, 172);">decisions-log.md</strong>——决策永久记录，重要决定不再靠回忆</section></li><li><section><strong style="color: rgb(72, 112, 172);">incidents.md</strong>——事故复盘日志，每次翻车都记录原因和修复方案</section></li></ul>
 <p style="margin: 1em 0px;">AI Agent 任务不再丢，重复发布问题基本消失。</p>
-<p style="margin: 1em 0px;"><img alt="Agent团队架构演进" data-ratio="0.799074074074074" data-type="jpeg" data-w="1080" src="assets/20d7e033eda63367dca9f4d9d38f4d00.webp" style="max-width: 100%;margin: 0px auto;display: block;height: auto !important;" title="Agent团队架构演进"/></p>
+<p style="margin: 1em 0px;"><img alt="Agent团队架构演进" data-ratio="0.799074074074074" data-type="jpeg" data-w="1080" src="assets/20d7e033eda63367dca9f4d9d38f4d00.jpg" style="max-width: 100%;margin: 0px auto;display: block;height: auto !important;" title="Agent团队架构演进"/></p>
 <hr style="margin-top: 20px;margin-bottom: 20px;border-width: 2px 0px 0px;border-style: solid none none;border-color: rgb(238, 242, 245) currentcolor currentcolor;border-image: none;border-radius: 2px;"/>
 <h3 style="padding: 0px;color: rgb(72, 112, 172);margin: 1.2em 0px 1em;font-size: 1.3em;"><span>阶段5：闭环失败（3/19）—— 记忆不更新比没记忆更危险</span></h3>
 <p style="margin: 1em 0px;"><strong style="color: rgb(72, 112, 172);">AI Agent 用旧的记忆骗了我。</strong></p>
@@ -99,7 +99,7 @@
 <p style="margin: 1em 0px;">踩了五个阶段的坑之后，我做了一次系统性调研：</p>
 <ul style="list-style-type: disc;"><li><section><strong style="color: rgb(72, 112, 172);">OpenClaw 官方文档</strong>：两层基础记忆 + bank/ 架构 + Retain/Recall/Reflect 模型</section></li><li><section><strong style="color: rgb(72, 112, 172);">社区 proactive-agent 技能</strong>：WAL 协议（Write-Ahead Log）+ Working Buffer + Compaction 恢复</section></li><li><section><strong style="color: rgb(72, 112, 172);">业界框架</strong>：LangChain 记忆分类、MemGPT/Letta 核心/归档/回溯三层架构、CrewAI 共享记忆</section></li></ul>
 <p style="margin: 1em 0px;">综合调研结果和 OpenClaw AI Agent 团队的实战经验，设计了 v2.0 方案——5 个核心维度。</p>
-<p style="margin: 1em 0px;"><img alt="记忆系统三大核心维度" data-ratio="0.5092592592592593" data-type="jpeg" data-w="1080" src="assets/3ff96d6cf792344861011590d638f035.webp" style="max-width: 100%;margin: 0px auto;display: block;height: auto !important;" title="记忆系统三大核心维度"/></p>
+<p style="margin: 1em 0px;"><img alt="记忆系统三大核心维度" data-ratio="0.5092592592592593" data-type="jpeg" data-w="1080" src="assets/3ff96d6cf792344861011590d638f035.jpg" style="max-width: 100%;margin: 0px auto;display: block;height: auto !important;" title="记忆系统三大核心维度"/></p>
 <hr style="margin-top: 20px;margin-bottom: 20px;border-width: 2px 0px 0px;border-style: solid none none;border-color: rgb(238, 242, 245) currentcolor currentcolor;border-image: none;border-radius: 2px;"/>
 <h3 style="padding: 0px;color: rgb(72, 112, 172);margin: 1.2em 0px 1em;font-size: 1.3em;"><span>维度1：分层存储（热/温/冷）</span></h3>
 <p style="margin: 1em 0px;">OpenClaw AI Agent 的记忆需要三层架构：</p>
@@ -175,7 +175,7 @@
 <p style="margin: 1em 0px;">没有记忆，OpenClaw AI Agent 永远是临时工。
 有了体系化的记忆，它才开始像一个能成长的员工。</p>
 </blockquote>
-<p style="margin: 1em 0px;"><img alt="AI系统演进时间线" data-ratio="0.6064814814814815" data-type="jpeg" data-w="1080" src="assets/51f88b6842b3ccd66948e495a2e0d234.webp" style="max-width: 100%;margin: 0px auto;display: block;height: auto !important;" title="AI系统演进时间线"/></p>
+<p style="margin: 1em 0px;"><img alt="AI系统演进时间线" data-ratio="0.6064814814814815" data-type="jpeg" data-w="1080" src="assets/51f88b6842b3ccd66948e495a2e0d234.jpg" style="max-width: 100%;margin: 0px auto;display: block;height: auto !important;" title="AI系统演进时间线"/></p>
 <hr style="margin-top: 20px;margin-bottom: 20px;border-width: 2px 0px 0px;border-style: solid none none;border-color: rgb(238, 242, 245) currentcolor currentcolor;border-image: none;border-radius: 2px;"/>
 <p style="margin: 1em 0px;">📚 <strong style="color: rgb(72, 112, 172);">往期精选：</strong> </p><p style="margin: 1em 0px;"><a class="normal_text_link mp_article_text_link" data-linktype="2" href="https://mp.weixin.qq.com/s?__biz=MzI3NjMyNzIxMg==&amp;mid=2247483701&amp;idx=1&amp;sn=600b8c76051bbff202ff854bd06caae1&amp;scene=21#wechat_redirect" localeditorid="1960x8pu3i3cqukq3gg" target="_blank" textvalue="实战复盘：OpenClaw 6人Agent Team险些全军覆没">实战复盘：OpenClaw 6人Agent Team险些全军覆没</a><br/></p><p style="margin: 1em 0px;"><a class="normal_text_link mp_article_text_link" data-linktype="2" href="https://mp.weixin.qq.com/s?__biz=MzI3NjMyNzIxMg==&amp;mid=2247483733&amp;idx=1&amp;sn=1ca191bca19aeede1a9fdafa840f74d5&amp;scene=21#wechat_redirect" localeditorid="5q1lu1e5ytw5u42qrk" target="_blank" textvalue='AI Agent 说"完成了"，我信了——然后被打脸了'>AI Agent 说"完成了"，我信了——然后被打脸了</a><br/></p>
 <hr style="margin-top: 20px;margin-bottom: 20px;border-width: 2px 0px 0px;border-style: solid none none;border-color: rgb(238, 242, 245) currentcolor currentcolor;border-image: none;border-radius: 2px;"/>

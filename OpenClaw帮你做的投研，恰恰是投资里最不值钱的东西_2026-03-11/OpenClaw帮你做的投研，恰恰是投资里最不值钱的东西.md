@@ -5,7 +5,7 @@
 
 ---
 
-![](assets/0025c2b8723faf59a8f87b9b8fa80760.webp)
+![](assets/0025c2b8723faf59a8f87b9b8fa80760.png)
 
 __图文 | 躺姐__
 
